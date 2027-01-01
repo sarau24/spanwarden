@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "1 Demo (type a question)", "type": "debugpy", "request": "launch",
+      "module": "spanwarden", "args": ["demo"], "console": "integratedTerminal" },
+    { "name": "2 Benchmark", "type": "debugpy", "request": "launch",
+      "module": "spanwarden", "args": ["bench"], "console": "integratedTerminal" },
+    { "name": "3 Quickstart example", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/examples/quickstart.py", "console": "integratedTerminal" },
+    { "name": "4 Web service on port 8088", "type": "debugpy", "request": "launch",
+      "module": "spanwarden", "args": ["serve"], "console": "integratedTerminal" }
+  ]
+}
